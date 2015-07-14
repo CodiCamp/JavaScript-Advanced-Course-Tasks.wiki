@@ -16,5 +16,5 @@ Each Sunday - 17-18:00 till 21:00
 Meetings are hosted in [Hackafe.org](http://hackafe.org)
 
 ## Recaps of meetings
-* Meeting 0
+* [Preliminary-meeting-0---12.07.2015](Meeting 0)
 
